@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Екатерина Тера | Рилс-мейкер и монтажёр в Астане</title>
-  <meta name="description" content="Портфолио Екатерины Тера. Съёмка и монтаж в Астане. Рилсы, репортажи и короткометражные фильмы.">
+  <meta name="description" content="Екатерина Тера, съёмка и монтаж в Астане. Видео с блогерами, интервью, КВН, свадьбы, репортажи и короткометражное кино.">
   <meta name="theme-color" content="#f5f5f5">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Екатерина Тера | Рилс-мейкер и монтажёр">
-  <meta property="og:description" content="Съёмка и монтаж в Астане. Рилсы, репортажи и короткометражные фильмы.">
+  <meta property="og:description" content="Видео с блогерами, интервью, свадьбы, КВН, репортажи и короткометражное кино.">
   <meta property="og:image" content="https://coldinfinity696969-byte.github.io/tera-frame/assets/astana-silver.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -17,8 +17,8 @@
   <link rel="icon" href="assets/baiterek.svg">
   <link rel="preload" href="assets/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/cormorant-Italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="argent.css">
-  <script defer src="studio.js"></script>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="gallery.js"></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -72,77 +72,158 @@
       <section class="portfolio wrap" id="works" aria-labelledby="work-title">
         <div class="section-top">
           <h2 id="work-title" data-kk="Таңдаулы жұмыстарым">Избранные работы</h2>
-          <div class="stepper">
-            <button type="button" class="prev" aria-label="Предыдущие работы" data-label="Алдыңғы жұмыстар"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-            <button type="button" class="next" aria-label="Следующие работы" data-label="Келесі жұмыстар"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-          </div>
+          <span class="total" aria-live="polite" aria-atomic="true"></span>
         </div>
-        <div class="rail" role="group" aria-labelledby="work-title">
-          <a class="work" href="assets/forum.mp4" aria-haspopup="dialog">
+        <div class="genres" role="group" aria-label="Виды съёмок" data-label="Түсірілім түрлері" hidden>
+<div class="filter-row">          <button type="button" data-filter="all" aria-pressed="true" aria-controls="projects" data-kk="Барлығы">Все</button>
+          <button type="button" data-filter="creators" aria-pressed="false" aria-controls="projects" data-kk="Блогерлер">Блогеры</button>
+          <button type="button" data-filter="wedding" aria-pressed="false" aria-controls="projects" data-kk="Үйлену тойлары">Свадьбы</button>
+          <button type="button" data-filter="kvn" aria-pressed="false" aria-controls="projects" data-kk="КВН">КВН</button></div>
+          <div class="filter-row">          <button type="button" data-filter="film" aria-pressed="false" aria-controls="projects" data-kk="Кино">Кино</button>
+          <button type="button" data-filter="interviews" aria-pressed="false" aria-controls="projects" data-kk="Сұхбаттар">Интервью</button>
+          <button type="button" data-filter="reports" aria-pressed="false" aria-controls="projects" data-kk="Репортаждар">Репортажи</button></div>
+        </div>
+        <div id="projects" class="projects" data-view="all" role="group" aria-labelledby="work-title">
+          <a class="work" href="assets/bota.mp4" data-id="bota" data-genres="creators" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/forum.webp" width="810" height="1440" loading="lazy" alt="">
-              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
-              <span class="time">0:45</span>
-            </span>
-            <strong>NEW VISION</strong>
-            <small data-kk="Астанадағы таныстырылым">Презентация в Астане</small>
-          </a>
-          <a class="work" href="assets/bota.mp4" aria-haspopup="dialog">
-            <span class="cover">
-              <img src="assets/bota.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/bota.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
               <span class="time">0:43</span>
             </span>
-            <strong>Бота Абдираманова</strong>
-            <small data-kk="Салонның ашылуы">Открытие салона</small>
+            <strong data-kk="Бота Абдираманова">Бота Абдираманова</strong>
+            <small data-kk="Астанадағы салонның ашылуы">Открытие салона в Астане</small>
           </a>
-          <a class="work" href="assets/aikerim.mp4" aria-haspopup="dialog">
+          <a class="work" href="assets/ceremony.mp4" data-id="ceremony" data-genres="wedding" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/aikerim.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/ceremony.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">0:34</span>
+            </span>
+            <strong data-kk="Той күні">День свадьбы</strong>
+            <small data-kk="Жас жұбайлардың серуені">Прогулка молодожёнов</small>
+          </a>
+          <a class="work" href="assets/forum.mp4" data-id="forum" data-genres="reports" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/forum.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">0:45</span>
+            </span>
+            <strong data-kk="NEW VISION">NEW VISION</strong>
+            <small data-kk="Астанадағы форум таныстырылымы">Презентация форума в Астане</small>
+          </a>
+          <a class="work" href="assets/kokshetau.mp4" data-id="kokshetau" data-genres="reports" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/kokshetau.webp" width="720" height="1280" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">3:38</span>
+            </span>
+            <strong data-kk="Көкшетау">Көкшетау</strong>
+            <small data-kk="Картоп, зығыр, сәбіз және мал шаруашылығы">Картофель, лён, морковь и животноводство</small>
+          </a>
+          <a class="work landscape" href="assets/graduation.mp4" data-id="graduation" data-genres="film" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/graduation.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">6:57</span>
+            </span>
+            <strong data-kk="«Выпускной»">«Выпускной»</strong>
+            <small data-kk="Қысқаметражды фильм">Короткометражный фильм</small>
+          </a>
+          <a class="work landscape" href="assets/kvn-game.mp4" data-id="kvn-game" data-genres="kvn reports" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/kvn-game.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">1:39</span>
+            </span>
+            <strong data-kk="КВН сахнасының сыртында">За кулисами КВН</strong>
+            <small data-kk="Ойыннан репортаж">Репортаж с игры</small>
+          </a>
+          <a class="work" href="assets/aikerim.mp4" data-id="aikerim" data-genres="creators" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/aikerim.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
               <span class="time">0:29</span>
             </span>
-            <strong>Айкерім Есенәлі</strong>
-            <small data-kk="Форум елшісі · Қазақша">Амбассадор форума · Қазақша</small>
+            <strong data-kk="Айкерім Есенәлі">Айкерім Есенәлі</strong>
+            <small data-kk="NEW VISION қазақ тілінде">NEW VISION на казахском</small>
           </a>
-          <a class="work" href="assets/voices.mp4" aria-haspopup="dialog">
+          <a class="work" href="assets/quarterfinal.mp4" data-id="quarterfinal" data-genres="kvn reports" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/voices.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/quarterfinal.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
-              <span class="time">0:49</span>
+              <span class="time">0:46</span>
             </span>
-            <strong>NEW VISION</strong>
-            <small data-kk="Спикерлермен сұхбат">Интервью со спикерами</small>
+            <strong data-kk="КВН">КВН</strong>
+            <small data-kk="Бірінші ширек финал">Первый четвертьфинал</small>
           </a>
-          <a class="work" href="assets/nv1.mp4" aria-haspopup="dialog">
+          <a class="work landscape" href="assets/strongman.mp4" data-id="strongman" data-genres="reports interviews" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/nv1.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/strongman.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
-              <span class="time">0:35</span>
+              <span class="time">3:26</span>
             </span>
-            <strong>NEW VISION</strong>
-            <small data-kk="Қонақтардың әсері">Впечатления гостей</small>
+            <strong data-kk="Михаил Шивляков">Михаил Шивляков</strong>
+            <small data-kk="Жаттығу залында алып күш иесімен сұхбат">Интервью с силачом в зале</small>
           </a>
-          <a class="work" href="assets/nv3.mp4" aria-haspopup="dialog">
+          <a class="work landscape" href="assets/sde.mp4" data-id="sde" data-genres="wedding" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/nv3.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/sde.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">9:25</span>
+            </span>
+            <strong data-kk="Үйлену тойы">Свадебный фильм</strong>
+            <small data-kk="Той күні жасалған монтаж">Монтаж в день свадьбы</small>
+          </a>
+          <a class="work landscape" href="assets/ruslan.mp4" data-id="ruslan" data-genres="interviews" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/ruslan.webp" width="960" height="540" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">0:39</span>
+            </span>
+            <strong data-kk="Руслан Назаретян">Руслан Назаретян</strong>
+            <small data-kk="Студиядағы сұхбат">Интервью в студии</small>
+          </a>
+          <a class="work" href="assets/nv3.mp4" data-id="nv3" data-genres="creators" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/nv3.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
               <span class="time">0:31</span>
             </span>
-            <strong>Айкерім Есенәлі</strong>
-            <small data-kk="Форумға шақыру · Орысша">Приглашение на форум · Русский</small>
+            <strong data-kk="Айкерім Есенәлі">Айкерім Есенәлі</strong>
+            <small data-kk="NEW VISION орыс тілінде">NEW VISION на русском</small>
           </a>
-          <a class="work" href="assets/nv2.mp4" aria-haspopup="dialog">
+          <a class="work" href="assets/voices.mp4" data-id="voices" data-genres="interviews" aria-haspopup="dialog">
             <span class="cover">
-              <img src="assets/nv2.webp" width="810" height="1440" loading="lazy" alt="">
+              <img src="assets/voices.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">0:49</span>
+            </span>
+            <strong data-kk="NEW VISION спикерлері">Спикеры NEW VISION</strong>
+            <small data-kk="Астанадағы сұхбат">Интервью в Астане</small>
+          </a>
+          <a class="work" href="assets/nv1.mp4" data-id="nv1" data-genres="interviews" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/nv1.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
+              <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="time">0:35</span>
+            </span>
+            <strong data-kk="NEW VISION қонақтары">Гости NEW VISION</strong>
+            <small data-kk="Қатысушылардың әсері">Впечатления участников</small>
+          </a>
+          <a class="work" href="assets/nv2.mp4" data-id="nv2" data-genres="reports" aria-haspopup="dialog">
+            <span class="cover">
+              <img src="assets/nv2.webp" width="810" height="1440" loading="lazy" decoding="async" alt="">
               <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
               <span class="time">0:28</span>
             </span>
-            <strong>NEW VISION</strong>
-            <small data-kk="Астанадағы кездесу · Қысқа нұсқа">Встреча в Астане · Короткая версия</small>
+            <strong data-kk="NEW VISION">NEW VISION</strong>
+            <small data-kk="Кездесуден қысқаша репортаж">Короткий репортаж о встрече</small>
           </a>
         </div>
-        <div class="meter" aria-hidden="true"><b id="slide">01</b><div class="position"><span></span></div><b>07</b></div>
+        <button type="button" class="more" aria-controls="projects" aria-expanded="false" hidden>
+          <span data-kk="Барлық жұмысты көру">Показать все работы</span>
+          <svg aria-hidden="true" class="down"><use href="#arrow"/></svg>
+        </button>
       </section>
       <section id="about" aria-labelledby="about-title">
         <div class="story wrap">
@@ -153,9 +234,13 @@
           <div class="bio">
             <p class="eyebrow micro" data-kk="Мен туралы">Обо мне</p>
             <h2 id="about-title" data-kk="Мен Екатерина Терамын">Я Екатерина Тера</h2>
-            <p data-kk="Астанада тұрамын. Үш жылдан бері тік және көлденең форматта видео түсіріп, монтаждаймын. Қысқа рилстер де, көлемді репортаждар мен қысқаметражды фильмдер де түсіремін.">Живу в Астане. Три года снимаю и монтирую вертикальные и горизонтальные видео. Делаю короткие рилсы, большие репортажи и короткометражные фильмы.</p>
-            <p data-kk="NEW VISION форумының таныстырылымында спикерлердің сөзін, қонақтардың кездесуін және залдағы көрермендердің әсерін түсірдім. Форум елшісі Айкерім Есенәлімен бірге қазақ және орыс тілдерінде екі ролик дайындадық.">На презентации NEW VISION я снимала спикеров, гостей и реакцию зала. С амбассадором форума Айкерім Есенәлі мы записали приглашения на казахском и русском языках.</p>
-            <p data-kk="Астанада Бота Абдираманованың сұлулық салонының ашылуын түсірдім. Роликтің басында Бота әлі стилистің креслосында отыр. Бірнеше секундтан кейін қонақтарды қарсы алып жатыр.">Для Боты Абдирамановой я сняла открытие её салона в Астане. В первых кадрах Бота ещё в кресле у стилиста, а через несколько секунд уже встречает гостей.</p>
+            <p data-kk="Астанада тұрамын. Үш жылдан бері тік және көлденең форматта видео түсіріп, монтаждаймын. Қысқа рилстер, көлемді репортаждар мен қысқаметражды фильмдер түсіремін.">Живу в Астане. Три года снимаю и монтирую вертикальные и горизонтальные видео. Делаю короткие рилсы, большие репортажи и короткометражные фильмы.</p>
+            <p data-kk="Көкшетаудағы шаруашылық туралы репортажда картоп, зығыр мен сәбіз өсірілетін алқаптарды, егін жинау науқанын және фермадағы малды түсірдім.">Для репортажа о хозяйстве в Көкшетау я снимала поля картофеля, льна и моркови, уборку урожая и животных на ферме.</p>
+            <h3 data-kk="Блогерлермен жұмыс">Работа с блогерами</h3>
+            <p data-kk="Астанада блогер Бота Абдираманованың сұлулық салонының ашылуын түсірдім. Алғашқы кадрларда Ботаны стилист дайындап жатыр. Содан кейін ол қонақтарды қарсы алып, бірге суретке түседі. Ролик салтанатты лента қию сәтімен аяқталады.">Для блогера Боты Абдирамановой я сняла открытие её салона в Астане. В первых кадрах Боте делают укладку. Через несколько секунд она уже встречает гостей и фотографируется с ними. Завершила ролик моментом, когда перерезают ленту.</p>
+            <p data-kk="NEW VISION форумының елшісі Айкерім Есенәлімен қазақ және орыс тілдерінде екі шақыру ролигін дайындадық. Айкерімнің сөзін сахна мен залда түсірілген кадрлармен толықтырып, әр нұсқаға сол тілде субтитр қостым.">Вместе с Айкерім Есенәлі, амбассадором NEW VISION, мы записали два приглашения на форум. Одно на казахском, второе на русском. Я дополнила рассказ Айкерім кадрами со сцены и из зала, а для каждой версии сделала свои субтитры.</p>
+            <p data-kk="Астанадағы NEW VISION таныстырылымында спикерлермен және қонақтармен де сұхбаттастым. Олардың пікірлерінен бөлек роликтер жасадым.">На презентации NEW VISION в Астане я записала короткие интервью со спикерами и гостями. Из их ответов собрала отдельные ролики.</p>
+            <a class="text-link related" href="#works" data-related="creators"><span data-kk="Блогерлермен түсірілген видеолар">Смотреть работы с блогерами</span><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </div>
       </section>

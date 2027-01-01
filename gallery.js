@@ -47,39 +47,49 @@
   });
   matchMedia('(max-width:920px)').addEventListener('change',closeMenu);
 
-  const items = all('.work');
-  const track = qs('.rail');
-  const prev = qs('.portfolio .prev');
-  const next = qs('.portfolio .next');
-  const progress = qs('.position span');
-  const slide = qs('#slide');
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let lastShown;
-  const count = String(items.length).padStart(2,'0');
-  qs('.meter b:last-child').textContent = count;
-  function update() {
-    const {scrollLeft:pos,scrollWidth:width,clientWidth:visible} = track;
-    prev.disabled = pos < 2;
-    next.disabled = pos >= width-visible-2;
-    const bounded = Math.max(0, Math.min(pos, width-visible));
-    const step = items[1].offsetLeft - items[0].offsetLeft;
-    const shown = next.disabled && visible < 1.8*step ? items.length : Math.round(bounded/step)+1;
-    if(lastShown !== shown) {
-      slide.textContent = String(shown).padStart(2, '0');
-      lastShown = shown;
+  const catalog = all('.work');
+  const projects = qs('#projects');
+  const filters = all('[data-filter]');
+  const total = qs('.total');
+  const more = qs('.more');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const previewSize = 9;
+  let items = catalog;
+  let selected = 'all';
+  function selectGenre(genre, expanded = false) {
+    selected = genre;
+    const matches = catalog.filter(el => genre === 'all' || el.dataset.genres.split(' ').includes(genre));
+    items = genre === 'all' && !expanded ? matches.slice(0,previewSize) : matches;
+    catalog.forEach(el => {el.hidden = !items.includes(el);});
+    projects.dataset.view = genre;
+    filters.forEach(btn => btn.setAttribute('aria-pressed', btn.dataset.filter === genre));
+    more.hidden = matches.length === items.length;
+    more.setAttribute('aria-expanded', expanded);
+    total.textContent = String(items.length).padStart(2,'0') + ' / ' + catalog.length;
+  }
+  qs('.genres').hidden = false;
+  selectGenre('all');
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    const genre = btn.dataset.filter;
+    if (selected === genre && genre !== 'all') return;
+    selectGenre(genre,genre === 'all');
+    if (!reduced.matches && projects.animate) {
+      projects.animate([{opacity:.55,transform:'translateY(7px)'},{opacity:1,transform:'none'}],
+        {duration:255,easing:'cubic-bezier(.16,.7,.25,1)'});
     }
-    progress.style.transform = 'translateX(' + 100*bounded/width + '%) scaleX(' + visible/width + ')';
-  }
-  function move(direction) {
-    const step = items[1].offsetLeft - items[0].offsetLeft;
-    const i = direction > 0 ? Math.floor((track.scrollLeft+2)/step)+1 : Math.ceil((track.scrollLeft-2)/step)-1;
-    track.scrollTo({left:step*i,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
-  }
-  prev.addEventListener('click', () => move(-1));
-  next.addEventListener('click', () => move(1));
-  track.addEventListener('scroll',update,{passive:true});
-  new ResizeObserver(update).observe(track);
-  update();
+  }));
+  more.addEventListener('click', () => {
+    selectGenre('all', true);
+    const first = items[previewSize];
+    first.focus({preventScroll:true});
+    first.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});
+  });
+  document.querySelectorAll('[data-related]').forEach(a => a.addEventListener('click', () => {
+    selectGenre(a.dataset.related);
+  }));
+  document.querySelectorAll('a[href="#works"]:not([data-related])').forEach(a => a.addEventListener('click', () => {
+    selectGenre('all');
+  }));
 
   if ('IntersectionObserver' in window) {
     for (const story of all('.story, .portfolio')) {
@@ -143,6 +153,7 @@
   function show(index) {
     current = (index + items.length) % items.length;
     const item = items[current];
+    dialog.classList.toggle('wide', item.classList.contains('landscape'));
     const label = item.querySelector('strong').textContent + ' · ' + item.querySelector('small').textContent;
     qs('#caption').textContent = label;
     qs('#counter').textContent = (current+1) + ' / ' + items.length;
@@ -168,10 +179,12 @@
     }
     screenBox.replaceChildren();
   }
-  items.forEach((item, index) => {
+  catalog.forEach(item => {
     item.addEventListener('click', event => {
       if(!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      const index = items.indexOf(item);
+      if (index < 0) return;
       show(index);
       dialog.showModal();
     });
