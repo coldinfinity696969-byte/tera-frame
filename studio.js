@@ -52,11 +52,23 @@
   const prev = qs('.portfolio .prev');
   const next = qs('.portfolio .next');
   const progress = qs('.position span');
+  const slide = qs('#slide');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let lastShown;
+  const count = String(items.length).padStart(2,'0');
+  qs('.meter b:last-child').textContent = count;
   function update() {
     const {scrollLeft:pos,scrollWidth:width,clientWidth:visible} = track;
     prev.disabled = pos < 2;
     next.disabled = pos >= width-visible-2;
-    progress.style.transform = 'translateX(' + 100*pos/width + '%) scaleX(' + visible/width + ')';
+    const bounded = Math.max(0, Math.min(pos, width-visible));
+    const step = items[1].offsetLeft - items[0].offsetLeft;
+    const shown = next.disabled && visible < 1.8*step ? items.length : Math.round(bounded/step)+1;
+    if(lastShown !== shown) {
+      slide.textContent = String(shown).padStart(2, '0');
+      lastShown = shown;
+    }
+    progress.style.transform = 'translateX(' + 100*bounded/width + '%) scaleX(' + visible/width + ')';
   }
   function move(direction) {
     const step = items[1].offsetLeft - items[0].offsetLeft;
@@ -70,8 +82,8 @@
   update();
 
   if ('IntersectionObserver' in window) {
-    const story = qs('.story');
-    if(story.getBoundingClientRect().top > innerHeight) {
+    for (const story of all('.story, .portfolio')) {
+      if(story.getBoundingClientRect().top <= innerHeight) continue;
       story.classList.add('coming');
       const reveal = new IntersectionObserver(([entry]) => {
         if(entry.isIntersecting) {
@@ -81,6 +93,48 @@
       }, {rootMargin:'0px 0px -8% 0px'});
       reveal.observe(story);
     }
+  }
+
+  // Keep the text and face still. The film and the monument move on different planes.
+  const scene = qs('.art');
+  const crown = qs('.monument');
+  const ribbon = qs('.celluloid');
+  const halo = qs('.halo');
+  const fine = matchMedia('(hover:hover) and (pointer:fine)');
+  let pointer = 0, actual = 0, frame = 0, inView = false;
+  function paint() {
+    frame = 0;
+    if (!inView || document.hidden || reduced.matches) return;
+    actual += (pointer-actual) * .12;
+    if(Math.abs(actual-pointer)<.012) actual=pointer;
+    const amount = Math.min(1,Math.max(0,window.scrollY/Math.max(420,innerHeight)));
+    crown.style.translate = (actual*5).toFixed(2)+'px '+(amount*19).toFixed(2)+'px';
+    halo.style.translate = (actual*-4).toFixed(2)+'px '+(amount*11).toFixed(2)+'px';
+    ribbon.style.transform = 'translate3d('+(amount*-32+actual*-9).toFixed(2)+'px,'+(-amount*14).toFixed(2)+'px,0) rotate('+((innerWidth<=720?-4:-1)+amount*1.35).toFixed(2)+'deg)';
+    if(actual!==pointer) schedule();
+  }
+  function schedule() {
+    if (!frame && inView && !reduced.matches && !document.hidden) frame=requestAnimationFrame(paint);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      schedule();
+    }).observe(scene);
+    window.addEventListener('scroll', schedule, {passive:true});
+    window.addEventListener('resize', schedule, {passive:true});
+    document.addEventListener('visibilitychange', schedule);
+    qs('.hero').addEventListener('pointermove', e => {
+      if(!fine.matches || !inView || reduced.matches || e.pointerType!=='mouse') return;
+      pointer = e.clientX/innerWidth*2-1;
+      schedule();
+    },{passive:true});
+    qs('.hero').addEventListener('pointerleave',()=>{pointer=0;schedule()});
+    reduced.addEventListener('change',()=>{
+      pointer=actual=0;
+      for(const el of [crown,halo,ribbon]) el.removeAttribute('style');
+      schedule();
+    });
   }
 
   const dialog = qs('dialog');
@@ -123,6 +177,21 @@
     });
   });
   const change = by => {release();show(current+by);};
+  let start;
+  dialog.addEventListener('touchstart', event => {
+    const point = event.touches[0];
+    const rect = screenBox.getBoundingClientRect();
+    start = event.touches.length===1 && point.clientY<rect.bottom-70 &&
+      !event.target.closest('button') ? [point.clientX,point.clientY] : null;
+  },{passive:true});
+  dialog.addEventListener('touchcancel',()=>{start=null;});
+  dialog.addEventListener('touchend', event => {
+    if(!start) return;
+    const point=event.changedTouches[0];
+    const dx=point.clientX-start[0], dy=point.clientY-start[1];
+    start=null;
+    if(Math.abs(dx)>58 && Math.abs(dx)>2*Math.abs(dy)) change(dx<0?1:-1);
+  },{passive:true});
   qs('dialog .prev').addEventListener('click', () => change(-1));
   qs('dialog .next').addEventListener('click', () => change(1));
   qs('dialog .close').addEventListener('click', () => dialog.close());
