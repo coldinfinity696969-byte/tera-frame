@@ -1,94 +1,253 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" id="top">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#151417">
-  <meta name="description" content="Екатерина Тера, видеомейкер в Астане. Рекламные Reels, обзоры ресторанов, интервью и репортажи. Портфолио TERA FRAME.">
-  <title>TERA FRAME | Видеосъёмка в Астане</title>
-  <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ekaterina Tera | Рилс-мейкер и монтажёр">
+  <meta property="og:description" content="Видео из Астаны и других городов. Реклама, концерты, КВН, свадьбы и ресторанные обзоры.">
+  <meta property="og:image" content="https://coldinfinity696969-byte.github.io/tera-frame/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ekaterina Tera. Кадры из портфолио">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Ekaterina Tera | Рилс-мейкер и монтажёр в Астане</title>
+  <meta name="description" content="Портфолио Екатерины Тера. Реклама, концерты, КВН, свадьбы и ресторанные обзоры. Смотрите работы прямо на сайте.">
+  <link rel="icon" href="assets/rec.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/monitor.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/covers/highlights.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="style.css">
+  <script src="films.js" defer></script>
   <script src="site.js" defer></script>
 </head>
-
 <body>
-<a class="skip" href="#main">К содержанию</a>
-<div class="cover">
-<header class="mast wrap" id="top">
-<a href="#top" class="signature" aria-label="Екатерина Тера, на главную"><span class="monogram" aria-hidden="true">TF</span><span>Екатерина Тера</span></a>
-<nav aria-label="Основная навигация"><a href="#work">Работы</a><a href="#services">Съёмка</a><a href="#about">Обо мне</a></nav>
-<a href="https://wa.me/77088513036" class="mast-contact" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+<svg class="defs" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.7c0-1.6 1.4-2.3 2.8-1.5l12 7.3c1.2.7 1.2 2.3 0 3l-12 7.3C7.4 21.6 6 21 6 19.3Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="quiet" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" stroke-linecap="round"/></symbol>
+    <symbol id="contract" viewBox="0 0 24 24"><path d="M10 4v6H4m16 0h-6V4m0 16v-6h6M4 14h6v6" stroke-linecap="round"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17M13 4.5l7.5 7.5-7.5 7.5"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M4.5 19.5l15-15M5 4.5h14.5V19"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><path d="M10 14 14 10M9 7l2-2a5.65 5.65 0 0 1 8 8l-2 2M15 17l-2 2a5.65 5.65 0 0 1-8-8l2-2"/></symbol>
+      <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20" stroke-width="2.15"/></symbol>
+    <symbol id="rec" viewBox="0 0 32 26"><path d="M1 8V1h8M23 1h8v7M31 18v7h-8M9 25H1v-7" stroke-width="2.15"/><circle cx="16" cy="13" r="6.8" fill="var(--red)" stroke="none"/></symbol>
+    <symbol id="tilt" viewBox="0 0 124 39">
+      <path d="M3 25Q70 5 119 9Q124 10 119 13Q85 17 42 29Q38 30 49 25L83 15Q48 19 5 29Q0 28 3 25Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="scribble" viewBox="0 0 200 70"><path d="M5 10C46 60 116 73 188 27M143 26C155 30 182 29 192 23C186 33 180 47 177 59" stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="bursts" viewBox="0 0 65 66">
+      <path d="M14 42C16 26 19 19 27 3M28 48C39 33 44 31 56 24M34 59Q46 54 62 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5"/>
+    </symbol>
+    <filter id="felt" x="-4%" y="-8%" width="108%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="12" result="fibers"/>
+      <feDisplacementMap in="SourceGraphic" in2="fibers" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+<a class="skip" href="#work" data-i="skip">Перейти к работам</a>
+<div class="exposure" aria-hidden="true"><div class="halo"></div></div>
+<header class="wrap mast">
+  <a class="brand" href="#top" aria-label="REC PROD VIDEO, Ekaterina Tera"><svg aria-hidden="true"><use href="#rec"/></svg>REC PROD VIDEO</a>
+  <nav class="navigation" data-label="nav" aria-label="Навигация">
+    <a href="#work" data-i="work">Работы</a>
+    <a href="#about" data-i="about">Обо мне</a>
+    <a href="#contact"><span data-i="connect">Связаться</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+  </nav>
+  <div class="langs" role="group" data-label="language" aria-label="Язык сайта">
+    <button lang="ru" data-lang="ru" type="button" aria-pressed="true">Русский</button>
+    <button lang="kk" data-lang="kk" type="button" aria-pressed="false">Қазақша</button>
+  </div>
 </header>
-</div>
-<main id="main">
-<section class="hero" aria-labelledby="headline">
- <div class="wrap motion-layout">
-  <div class="motion-heading">
-   <h1 id="headline" aria-label="TERA FRAME"><span>TERA</span> <em>Frame</em></h1>
-   <div class="motion-credit"><p class="motion-place">Видеосъёмка в Астане</p><p>Реклама, ресторанные обзоры и репортажи Екатерины Тера</p></div>
-  </div>
-  <div class="screening">
-   <picture class="still"><source media="(max-width: 650px)" srcset="assets/cut-mobile.webp"><img src="assets/cut-wide.webp" width="1152" height="432" fetchpriority="high" alt="Кадр из съёмки GUSSI Космос"></picture>
-   <video class="motion-film" muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>
-   <div class="film-bar"><span aria-hidden="true">Шоурил</span><button class="motion-control" type="button" aria-label="Воспроизвести шоурил" hidden><span class="play-icon"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5v13L16 10z"/></svg></span><span class="pause-icon"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg></span></button></div>
-  </div>
-  <div class="motion-footer"><nav class="film-links" aria-label="Полные версии роликов из шоурила"><a href="assets/gussi.mp4" data-project="gussi" aria-label="Смотреть полностью: GUSSI Космос"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5v13L16 10z"/></svg><span>GUSSI Космос</span></a><a href="assets/pro-hinkali.mp4" data-project="pro-hinkali" aria-label="Смотреть полностью: Pro.Хинкали"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5v13L16 10z"/></svg><span>Pro.Хинкали</span></a><a href="assets/concert.mp4" data-project="concert" aria-label="Смотреть полностью: Концерт «Голоса»"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5v13L16 10z"/></svg><span>«Голоса»</span></a></nav><a class="all-work" href="#work">Смотреть работы <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
- </div>
-</section>
-<section class="collection" id="work" aria-labelledby="work-title"><div class="wrap">
-<div class="section-heading"><h2 id="work-title">Избранные <em>работы</em></h2><span class="count" id="work-count">11 видео</span></div>
-<div class="filters" role="group" aria-label="Фильтр работ" hidden><button type="button" data-filter="all" aria-pressed="true">Все работы</button><button type="button" data-filter="food" aria-pressed="false">Рестораны</button><button type="button" data-filter="commercial" aria-pressed="false">Реклама</button><button type="button" data-filter="people" aria-pressed="false">Интервью</button><button type="button" data-filter="reportage" aria-pressed="false">Репортажи</button><button type="button" data-filter="event" aria-pressed="false">Частные события</button></div><p class="sr" id="filter-status" aria-live="polite"></p><div class="work-grid">
-<article id="pro-hinkali" data-category="food"><a class="project" href="assets/pro-hinkali.mp4" data-project="pro-hinkali" data-title="Pro.Хинкали" aria-label="Смотреть видео: Pro.Хинкали">
-<div class="thumb"><img src="assets/pro-hinkali.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">1:38</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Pro.Хинкали</h3><p>Обзор ресторана</p></div></a></article>
-<article id="gussi" data-category="commercial"><a class="project" href="assets/gussi.mp4" data-project="gussi" data-title="GUSSI Космос" aria-label="Смотреть видео: GUSSI Космос">
-<div class="thumb"><img src="assets/gussi.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">0:11</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>GUSSI Космос</h3><p>Рекламный ролик</p></div></a></article>
-<article id="ruslan" data-category="people"><a class="project" href="assets/ruslan.mp4" data-project="ruslan" data-title="Руслан Назаретян" aria-label="Смотреть видео: Руслан Назаретян">
-<div class="thumb"><img src="assets/ruslan.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><span class="time">0:39</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Руслан Назаретян</h3><p>Интервью</p></div></a></article>
-<article id="new-vision" data-category="reportage"><a class="project" href="assets/new-vision.mp4" data-project="new-vision" data-title="NEW VISION Астана 2025" aria-label="Смотреть видео: NEW VISION Астана 2025">
-<div class="thumb"><img src="assets/new-vision.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">0:45</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>NEW VISION Астана 2025</h3><p>Репортаж с форума</p></div></a></article>
-<article id="mixit" data-category="commercial"><a class="project" href="assets/mixit.mp4" data-project="mixit" data-title="MIXIT" aria-label="Смотреть видео: MIXIT">
-<div class="thumb"><img src="assets/mixit.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">0:09</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>MIXIT</h3><p>Реклама продукта</p></div></a></article>
-<article id="remi" data-category="food"><a class="project" href="assets/remi.mp4" data-project="remi" data-title="Remi" aria-label="Смотреть видео: Remi">
-<div class="thumb"><img src="assets/remi.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">2:13</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Remi</h3><p>Обзор ресторана</p></div></a></article>
-<article id="bella" data-category="food"><a class="project" href="assets/bella.mp4" data-project="bella" data-title="Белла, красное" aria-label="Смотреть видео: Белла, красное">
-<div class="thumb"><img src="assets/bella.webp" width="486" height="864" loading="lazy" decoding="async" alt=""><span class="time">2:42</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Белла, красное</h3><p>Обзор ресторана</p></div></a></article>
-<article id="1984" data-category="food"><a class="project" href="assets/1984.mp4" data-project="1984" data-title="Бар 1984" aria-label="Смотреть видео: Бар 1984">
-<div class="thumb"><img src="assets/1984.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">2:00</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Бар 1984</h3><p>Обзор бара</p></div></a></article>
-<article id="beauty" data-category="commercial"><a class="project" href="assets/beauty.mp4" data-project="beauty" data-title="Beauty МК 24" aria-label="Смотреть видео: Beauty МК 24">
-<div class="thumb"><img src="assets/beauty.webp" width="451" height="800" loading="lazy" decoding="async" alt=""><span class="time">0:28</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Beauty МК 24</h3><p>Beauty-съёмка</p></div></a></article>
-<article id="concert" data-category="reportage"><a class="project" href="assets/concert.mp4" data-project="concert" data-title="Концерт «Голоса»" aria-label="Смотреть видео: Концерт «Голоса»">
-<div class="thumb"><img src="assets/concert.webp" width="540" height="960" loading="lazy" decoding="async" alt=""><span class="time">1:08</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Концерт «Голоса»</h3><p>Концертный репортаж</p></div></a></article>
-<article id="wedding" data-category="event"><a class="project" href="assets/wedding.mp4" data-project="wedding" data-title="Свадьба Игоря" aria-label="Смотреть видео: Свадьба Игоря">
-<div class="thumb"><img src="assets/wedding.webp" width="451" height="800" loading="lazy" decoding="async" alt=""><span class="time">1:28</span><span class="project-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></div>
-<div class="caption"><h3>Свадьба Игоря</h3><p>Свадебная съёмка</p></div></a></article>
-</div></div></section>
-<section id="services" class="services wrap" aria-labelledby="services-title">
-<div class="services-head"><h2 id="services-title">Что будем <br><em>снимать?</em></h2><p>Можно прийти с готовым сценарием или рассказать, что хочется показать.</p></div>
-<div class="formats"><details open><summary>Реклама и Reels<span aria-hidden="true"></span></summary><p>Ролики для таргета и соцсетей, видео о продукте, услуге или бренде.</p></details><details><summary>Рестораны и гастрономия<span aria-hidden="true"></span></summary><p>Обзоры заведений, съёмка блюд, меню и интерьеров.</p></details><details><summary>Эксперты и блогеры<span aria-hidden="true"></span></summary><p>Интервью, экспертные Reels, видеовизитки и видео в формате «говорящая голова».</p></details><details><summary>Репортажи<span aria-hidden="true"></span></summary><p>Форумы, открытия, выставки, концерты и съёмка за кулисами.</p></details><details><summary>Свадьбы и частные события<span aria-hidden="true"></span></summary><p>Свадьбы, қыз ұзату, семейные праздники и love story.</p></details><details><summary>Имиджевые и творческие съёмки<span aria-hidden="true"></span></summary><p>Fashion, beauty и творческие проекты.</p></details></div></section>
-<section id="about" class="about" aria-labelledby="about-title"><div class="about-layout wrap">
-<figure><a href="assets/pro-hinkali.mp4" data-project="pro-hinkali" aria-label="Смотреть обзор ресторана Pro.Хинкали"><img src="assets/restaurant-sequence.webp" alt="Три кадра из обзора. Повар лепит хинкали, готовое блюдо и ведущий за столом." loading="lazy" width="1100" height="550"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L20 12z"/></svg></span></a><figcaption>Кадры из ресторанного обзора</figcaption></figure>
-<div class="bio"><p>За камерой</p><h2 id="about-title">Екатерина <br><em>Тера</em></h2><p>Я три года снимаю в России и Казахстане. Сейчас работаю в Астане. В моём портфолио рядом живут ресторанные обзоры, разговоры с людьми и концерты.</p></div></div></section>
-<section class="contact" aria-labelledby="contact-title"><div class="wrap"><div><h2 id="contact-title">Обсудим <em>съёмку?</em></h2><p>Напишите, что хотите снять, где и когда.</p></div><a class="contact-action" href="https://wa.me/77088513036" target="_blank" rel="noopener noreferrer">Написать в WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section>
-</main><footer class="footer wrap"><a class="signature" href="#top" aria-label="TERA FRAME, наверх"><span class="monogram" aria-hidden="true">TF</span><span>TERA FRAME</span></a><p>Екатерина Тера, Астана</p><a class="back-top" href="#top">Наверх</a></footer>
-<dialog class="player" aria-labelledby="player-title">
-    <div class="player-head">
-      <h2 id="player-title"></h2>
-      <form method="dialog"><button class="player-close" aria-label="Закрыть видео" autofocus><span aria-hidden="true"></span></button></form>
+<main>
+<section class="hero" aria-labelledby="name">
+  <div class="showcase" role="group" data-label="selection" aria-label="Избранные видео">
+    <div class="studio wrap">
+      <div class="identity">
+        <div class="location">
+          <span class="place"><svg aria-hidden="true"><use href="#world"/></svg><span data-i="location">Астана, Казахстан</span></span>
+          <span class="dash"></span><span class="dates">2024&#8211;2026</span>
+        </div>
+        <h1 id="name">
+          <span class="sr">Ekaterina Tera</span>
+          <svg class="nameplate" viewBox="0 0 512 100" preserveAspectRatio="none" fill="currentColor" aria-hidden="true">
+        <defs>
+          <path id="letter-e" d="M0 0H50V19H23V39H47V58H23V81H51V100H0Z"/>
+          <path id="letter-k" d="M0 0H23V40L36 0H59L40 46L58 100H34L23 56V100H0Z"/>
+          <path id="letter-a" fill-rule="evenodd" d="M0 100L15 0H49L64 100H40L38 83H25L23 100ZM26.6 65H36.4L31.5 20Z"/>
+          <path id="letter-t" d="M0 0H57V20H40V100H17V20H0Z"/>
+          <path id="letter-r" fill-rule="evenodd" d="M0 0H32Q58 0 58 22V32Q58 46 45 49Q57 52 57 66V87Q57 96 59 100H35Q33.5 97 33.5 90V65Q33.5 58 27 58H23V100H0ZM23 18V40H28Q35 40 35 33V25Q35 18 28 18Z"/>
+          <path id="letter-i" d="M0 0H23V100H0Z"/>
+          <path id="letter-n" d="M0 0H23L40 52V0H61V100H39L21 48V100H0Z"/>
+        </defs>
+        <use href="#letter-e"/><use href="#letter-k" x="56"/><use href="#letter-a" x="118"/>
+        <use href="#letter-t" x="174"/><use href="#letter-e" x="235"/><use href="#letter-r" x="290"/>
+        <use href="#letter-i" x="354"/><use href="#letter-n" x="383"/><use href="#letter-a" x="448"/>
+          </svg>
+          <svg class="autograph" aria-hidden="true" viewBox="0 0 530 245" fill="none">
+            <defs>
+              <mask id="ink-mask" maskUnits="userSpaceOnUse" x="-14" y="-25" width="575" height="290">
+                <path pathLength="1" d="M25 92C37 76 234 28 301 36" stroke="white" stroke-width="54" stroke-linecap="round"/>
+                <path pathLength="1" d="M167 47Q113 125 86 209" stroke="white" stroke-width="57" stroke-linecap="round"/>
+                <path pathLength="1" d="M140 160Q202 135 205 111C175 86 116 211 192 179Q235 161 258 103L219 186Q276 92 313 103L303 126C328 109 366 81 376 112C361 69 271 186 328 167L386 101C331 189 390 176 465 99" stroke="white" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+                <path pathLength="1" d="M125 231Q314 172 507 168L292 227" stroke="white" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+              </mask>
+            </defs>
+            <g mask="url(#ink-mask)" fill="currentColor">
+              <path d="M16 86C46 68 209 23 281 24Q303 25 308 37C307 42 295 40 270 42C210 49 143 71 64 92L29 102Q22 104 16 93Q12 91 16 86ZM17 80Q178 24 294 24C239 22 107 52 17 80Z"/>
+              <path d="M161 36Q168 25 184 35L177 53C152 88 113 169 89 219Q85 226 77 218L72 209C75 184 124 89 161 36ZM81 201Q96 156 145 77Q118 130 81 201Z"/>
+              <path fill-rule="evenodd" d="M145 149C165 110 196 89 210 103C236 128 173 159 158 163Q154 190 190 170C216 154 235 123 246 100Q251 91 263 102Q268 105 259 122C273 108 303 85 316 98Q324 107 306 128L297 124L300 112C280 122 249 155 227 184Q223 190 213 182C208 178 215 167 216 163C164 217 124 187 145 149ZM165 146Q197 126 197 116C194 116 175 130 165 146Z"/>
+              <path d="M362 112Q356 104 342 113C320 128 294 165 318 155Q343 141 374 99Q381 92 391 104C393 110 364 149 375 149Q393 149 460 98L465 101C440 135 350 209 352 145Q309 192 292 165C277 139 361 53 375 103Q374 110 362 112Z"/>
+              <path d="M119 221Q262 177 430 162Q529 153 505 174C482 189 350 217 302 226L285 224C352 203 393 191 458 176C314 190 187 221 132 236Q122 236 119 221ZM135 218Q217 192 321 177Q188 202 135 218ZM310 227Q421 206 473 188L371 218Z"/>
+            </g>
+          </svg>
+        </h1>
+        <p data-i="role">Рилс-мейкер и монтажёр</p>
+        <button id="watch-reel" class="watch-reel" type="button"><svg aria-hidden="true"><use href="#play"/></svg><span data-i="reel">Смотреть шоурил</span> <time datetime="PT26S">0:26</time></button>
+      </div>
+      <div class="set">
+        <div class="table-shadow" aria-hidden="true"></div>
+        <div class="television">
+          <div class="machine" id="monitor">
+            <canvas class="bounce" aria-hidden="true" width="36" height="30"></canvas>
+            <img class="case" src="assets/monitor.webp" width="1000" height="840" fetchpriority="high" alt="">
+            <div class="edge-light" data-plane="screen" aria-hidden="true"><canvas width="112" height="96"></canvas></div>
+            <div class="stage" id="stage" data-plane="screen">
+              <span class="frost" aria-hidden="true"></span>
+              <div class="reflection" aria-hidden="true"></div>
+              <div class="sweep" aria-hidden="true"></div>
+              <div class="flash" aria-hidden="true"></div>
+            </div>
+            <div class="counter-face" aria-hidden="true" data-plane="counter"></div>
+            <i class="live-led" aria-hidden="true" data-plane="led"></i>
+            <div data-plane="scale" aria-hidden="true"></div>
+            <div data-plane="knob">
+              <div class="selector" role="slider" id="dial" tabindex="0" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" aria-label="Выбрать ролик" data-label="tune">
+                <div class="dial-face"><i></i></div>
+              </div>
+            </div>
+            <button type="button" class="key back" data-plane="left" data-label="prev" id="back" aria-label="Предыдущий ролик"></button>
+            <button type="button" class="key" data-plane="right" data-label="next" id="next" aria-label="Следующий ролик"></button>
+            <button type="button" class="key" data-plane="hold" id="motion" data-label="stop"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+            <div class="knob-hint" aria-hidden="true">
+              <span data-i="turn">Крути</span><svg viewBox="0 0 154 72"><path pathLength="1" d="M150 14Q146 52 104 53C71 54 62 26 80 25C99 24 93 66 8 49M29 36 6 49 26 65"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <video controls playsinline preload="metadata"></video>
-    <p class="player-error" hidden>Видео не загрузилось. Закройте плеер и попробуйте открыть ролик ещё раз.</p>
-  </dialog>
+    <div class="transport wrap">
+      <a class="index-link" href="#work"><span data-i="allWork">Все работы</span><svg aria-hidden="true"><use href="#right"/></svg></a>
+      <div class="ruler" role="group" data-label="selection" aria-label="Избранные видео"></div>
+      <span class="tuned" aria-hidden="true"><span class="position"></span><span id="tuned-name"></span></span>
+    </div>
+  </div>
+  <noscript><p class="wrap">Для просмотра подборки включите JavaScript. Видеоны көру үшін JavaScript қосыңыз.</p></noscript>
+</section>
+<section class="portfolio" id="work" aria-labelledby="work-title">
+  <span class="patch-cord" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="work-head">
+      <h2 id="work-title"><span data-i="work">Работы</span><sup id="total"></sup></h2>
+      <div class="view" role="group" data-label="view" aria-label="Вид подборки">
+        <button type="button" id="grid-view" aria-pressed="true" data-label="grid" aria-label="Плитка"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+        <button type="button" id="list-view" aria-pressed="false" data-label="list" aria-label="Список"><svg aria-hidden="true"><use href="#list"/></svg></button>
+      </div>
+    </div>
+    <div id="filters" role="group" aria-label="Фильтр по жанру" data-label="filter"></div>
+    <p class="sr" aria-live="polite" id="result"></p>
+    <div id="collection"></div>
+    <button class="more" type="button" hidden id="more"><span data-i="more">Показать ещё</span><span class="remaining"></span><svg aria-hidden="true"><use href="#right"/></svg></button>
+  </div>
+</section>
+<section id="about" class="about" aria-labelledby="author">
+  <div class="about-copy wrap">
+    <h2 id="author"><span class="greeting" data-i="greeting">Привет!</span><span data-i="hello">Я Катя Тера</span><svg class="sparks" aria-hidden="true"><use href="#bursts"/></svg></h2>
+    <p data-i="bio">Живу в Астане, снимаю и монтирую с 2024 года. За это время успела поработать с командой Высшей лиги КВН, снять уборку картофеля в Казахстане и собрать фильм о свадьбе прямо в день торжества.</p>
+  </div>
+  <div class="film-wall" aria-label="Кадры из работ" data-label="stills" role="group">
+    <canvas id="ribbon" aria-hidden="true"></canvas>
+    <button class="stock" hidden type="button" data-label="reel" aria-label="Смотреть шоурил">
+      <img src="assets/stock.webp" loading="lazy" decoding="async" alt="" width="1180" height="1180" draggable="false">
+      <span aria-hidden="true"><svg><use href="#play"/></svg></span>
+    </button>
+    <div class="print-track" id="prints"></div>
+    <button class="feed" type="button" data-label="wind" aria-label="Тяни за плёнку, следующий кадр">
+      <svg viewBox="0 0 105 40" aria-hidden="true"><path d="M99 24C74 11 62 26 72 31C87 38 101 4 9 23M30 7 6 24 31 33" pathLength="1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span data-i="drag">Тяни</span>
+    </button>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <p data-i="invite">Есть идея для съёмки или нужен монтаж?</p>
+    <a class="contact" href="https://wa.me/77088513036" target="_blank" rel="noopener noreferrer">
+      <span data-i="write">Написать в&nbsp;WhatsApp</span>
+      <svg aria-hidden="true"><use href="#external"/></svg>
+    </a>
+    <div class="baseline">
+      <a href="#top" class="brand"><svg aria-hidden="true"><use href="#rec"/></svg>Ekaterina Tera</a>
+      <a href="tel:+77088513036" dir="ltr">+7 708 851 30 36</a>
+      <a class="top-link" href="#top"><span data-i="top">Наверх</span><svg aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+  </div>
+</footer>
+<dialog id="viewer" aria-labelledby="film-title">
+  <canvas id="spill" width="5" height="5" aria-hidden="true"></canvas>
+  <div class="cinema">
+    <div class="bar">
+      <div class="film-credit">
+        <h2 id="film-title"></h2>
+        <p id="film-type"></p>
+      </div>
+      <button id="share" type="button" hidden data-label="copy"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+      <button id="close" type="button" data-label="close" autofocus aria-label="Закрыть"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="screen">
+      <video id="film" playsinline controls preload="none"></video>
+      <div id="jump-cues" role="group" data-label="chapters" hidden></div>
+      <div id="shutter" aria-hidden="true"><svg><use href="#play"/></svg></div>
+      <div id="loading" hidden aria-hidden="true"></div>
+      <p id="error" hidden data-i="error">Не удалось открыть видео. Попробуйте ещё раз.</p>
+    </div>
+    <div class="context" hidden>
+      <button type="button" id="source" hidden>
+        <i aria-hidden="true"></i><span id="source-name"></span>
+        <span class="source-action" data-i="whole">Смотреть целиком</span>
+        <svg aria-hidden="true"><use href="#external"/></svg>
+      </button>
+      <button type="button" id="returnReel" hidden>
+        <svg aria-hidden="true"><use href="#right"/></svg>
+        <span data-i="returnReel">К подборке</span><time></time>
+      </button>
+    </div>
+    <div class="seek" id="seek">
+      <div class="stills" aria-hidden="true"><div id="track-shade"></div><div id="playhead"></div></div>
+      <div id="marks" aria-hidden="true"></div>
+      <input id="scrub" data-label="seek" aria-label="Перемотка по кадрам" type="range" min="0" max="100" step="0.05" value="0">
+      <output id="time" aria-hidden="true"></output>
+    </div>
+    <div class="tools">
+      <button type="button" id="toggle" data-label="play"><svg aria-hidden="true"><use href="#play"/></svg></button>
+      <button type="button" id="sound" data-label="mute"><svg aria-hidden="true"><use href="#volume"/></svg></button>
+      <div class="readout" aria-hidden="true"><span id="elapsed"></span><span id="length"></span></div>
+      <div class="player-nav">
+        <button type="button" id="prior" class="back" data-label="prior"><svg aria-hidden="true"><use href="#right"/></svg><span data-i="prior">Назад</span></button>
+        <span id="counter" aria-live="polite"></span>
+        <button type="button" id="forward" data-label="forward"><span data-i="forward">Дальше</span><svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+      <button type="button" id="fill" data-label="full"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+    </div>
+    <output id="message"></output>
+  </div>
+</dialog>
 </body>
 </html>
