@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mira | Reels-мейкер и монтажёр в Астане</title>
-  <meta name="description" content="Mira, съёмка и монтаж в Астане. Блогеры Казахстана, форум NEW VISION, «Лига городов» на ТНТ и закулисье КВН.">
+  <meta name="description" content="Mira, съёмка и монтаж в Астане. От интервью и репортажей до свадебных фильмов. Работы для блогеров, ресторанов и брендов.">
   <meta name="theme-color" content="#f5f5f5">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mira | Reels-мейкер и монтажёр">
-  <meta property="og:description" content="Съёмка и монтаж в Астане. Блогеры Казахстана, NEW VISION, «Лига городов» и КВН.">
-  <meta property="og:image" content="https://coldinfinity696969-byte.github.io/tera-frame/assets/mira-share.jpg">
+  <meta property="og:description" content="Съёмка и монтаж в Астане. NEW VISION, «Лига городов» на ТНТ, концерты, свадьбы и реклама.">
+  <meta property="og:image" content="https://coldinfinity696969-byte.github.io/tera-frame/assets/showcase.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://coldinfinity696969-byte.github.io/tera-frame/">
   <link rel="preload" href="assets/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/cormorant-Italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="mira.css">
-  <script defer src="mira.js"></script>
+  <link rel="stylesheet" href="cinema.css">
+  <script defer src="cinema.js"></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -47,16 +47,19 @@
             <h1 id="name"><em>Mira</em></h1>
             <p class="role" data-kk="Reels-мейкер және монтажер">Reels-мейкер и монтажёр</p>
           </div>
-          <div class="art">
-            <div class="halo" aria-hidden="true"></div>
-            <div class="monument" aria-hidden="true">
-              <img src="assets/crown.svg" width="800" height="1680" alt="">
-              <svg class="shine"><use href="#spark"/></svg>
+          <div class="show" aria-label="Шоурил Mira" data-label="Mira шоу-рилі" role="group">
+            <picture>
+              <source media="(max-width:720px)" srcset="assets/show-mobile.webp">
+              <img src="assets/show-desktop.webp" fetchpriority="high" width="1152" height="1024" alt="">
+            </picture>
+            <div class="reel-slot" aria-hidden="true"></div>
+            <div class="show-tools" hidden>
+              <div class="progress" aria-hidden="true"><i></i></div>
+              <button type="button" class="toggle" aria-label="Запустить шоурил" data-label="Шоу-рилді қосу">
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="4" d="M8 4v16M16 4v16"/></svg>
+                <svg class="play-icon" aria-hidden="true"><use href="#play"/></svg>
+              </button>
             </div>
-            <div class="portrait">
-              <img src="assets/astana-1500.webp" srcset="assets/astana-810.webp 810w, assets/astana-1500.webp 1500w" sizes="(max-width: 720px) 100vw, 54vw" width="1500" height="2000" fetchpriority="high" alt="Mira у Байтерека в Астане" data-alt="Mira Астанадағы Бәйтеректің жанында">
-            </div>
-            <div class="celluloid" aria-hidden="true"><img src="assets/reel.webp" width="2600" height="812" alt=""><span class="gloss"></span></div>
           </div>
           <div class="actions">
             <a class="button" href="https://wa.me/77088513036" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#whatsapp"/></svg><span data-kk="Түсірілімді талқылау">Обсудить съёмку</span></a>
@@ -67,7 +70,30 @@
       <section class="portfolio wrap" id="works" aria-labelledby="work-title">
         <div class="section-top">
           <h2 id="work-title" data-kk="Таңдаулы жұмыстарым">Избранные работы</h2>
-          <span class="total" data-kk="11 видео">11 работ</span>
+
+          <div class="picker">
+            <span class="total" data-kk="55 видео">55 работ</span>
+            <label>
+              <span data-kk="Бөлімдер">Разделы</span>
+              <svg width="16" height="16" aria-hidden="true" viewBox="0 0 20 20"><path d="m4 7 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              <select aria-label="Разделы" data-label="Бөлімдер">
+                <option value="" data-kk="Бөлімдер">Разделы</option>
+                <option value="creators" data-kk="Қазақстан блогерлері">Блогеры КЗ</option>
+                <option value="vision" data-kk="NEW VISION">NEW VISION</option>
+                <option value="liga" data-kk="«Омская сборная»">«Омская сборная»</option>
+                <option value="kvn" data-kk="КВН сахнасының сыртында">За кулисами КВН</option>
+                <option value="camera" data-kk="Камера алдында">Говорящая голова</option>
+                <option value="reports" data-kk="Репортаждар мен сұхбаттар">Большие репортажи и интервью</option>
+                <option value="restaurants" data-kk="Мейрамханалар">Рестораны</option>
+                <option value="events" data-kk="Концерттер, іс-шаралар мен клиптер">Концерты, мероприятия и клипы</option>
+                <option value="places" data-kk="Жылжымайтын мүлік">Недвижимость</option>
+                <option value="fields" data-kk="Көкшетаудағы өндіріс">Производство в Көкшетау</option>
+                <option value="weddings" data-kk="Үйлену тойлары және неке қию">Свадьбы и регистрации</option>
+                <option value="film" data-kk="«Выпускной»">«Выпускной»</option>
+                <option value="ads" data-kk="Контент және жарнама">Контент и реклама</option>
+              </select>
+            </label>
+          </div>
         </div>
         <div class="shelves">
           <section class="chapter" id="creators" aria-labelledby="label-creators">
@@ -130,7 +156,8 @@
           </section>
           <section class="chapter" id="liga" aria-labelledby="label-liga">
             <div class="chapter-top">
-              <h3 id="label-liga" data-kk="ТНТ арнасындағы «Лига городов»">«Лига городов» на ТНТ</h3>
+              <div><h3 id="label-liga" data-kk="«Омская сборная» және ТНТ арнасындағы «Лига городов»">«Омская сборная» и «Лига городов» на ТНТ</h3>
+                <p class="league" data-kk="Омбы қаласының КВН Жоғары лигасының командасы">Команда Высшей лиги КВН из Омска</p></div>
               <div class="stepper" hidden>
                 <button type="button" class="prev" aria-controls="reel-liga" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
                 <button type="button" class="next" aria-controls="reel-liga" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
@@ -213,28 +240,523 @@
               </a>
             </div>
           </section>
+          <section class="chapter" id="camera" aria-labelledby="label-camera">
+            <div class="chapter-top">
+              <h3 id="label-camera" data-kk="Камера алдында">Говорящая голова</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-camera" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-camera" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-camera" role="group" aria-labelledby="label-camera">
+              <a class="work" href="assets/arman-os.mp4" data-id="arman-os" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/arman-os.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:27</span>
+                </span>
+                <strong data-kk="Арман">Арман</strong>
+                <small data-kk="«Омская сборная»">«Омская сборная»</small>
+              </a>
+              <a class="work" href="assets/zagidulin.mp4" data-id="zagidulin" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/zagidulin.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:26</span>
+                </span>
+                <strong data-kk="Руся Загидулин">Руся Загидулин</strong>
+                <small data-kk="Студиядағы сұхбат">Интервью в студии</small>
+              </a>
+              <a class="work" href="assets/asan.mp4" data-id="asan" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/asan.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:26</span>
+                </span>
+                <strong data-kk="Асан">Асан</strong>
+                <small data-kk="«Омская сборная»">«Омская сборная»</small>
+              </a>
+              <a class="work" href="assets/foot.mp4" data-id="foot" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/foot.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:36</span>
+                </span>
+                <strong data-kk="Фоот">Фоот</strong>
+                <small data-kk="Сахнадағы өнер туралы">О выступлениях на сцене</small>
+              </a>
+              <a class="work" href="assets/gussi-talk.mp4" data-id="gussi-talk" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/gussi-talk.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:36</span>
+                </span>
+                <strong data-kk="GUSSI">GUSSI</strong>
+                <small data-kk="Камера алдында операциялық директор">Операционный директор в кадре</small>
+              </a>
+              <a class="work" href="assets/salon.mp4" data-id="salon" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/salon.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:29</span>
+                </span>
+                <strong data-kk="Салонда">В салоне</strong>
+                <small data-kk="Қызметтер туралы">Рассказ об услугах</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="reports" aria-labelledby="label-reports">
+            <div class="chapter-top">
+              <h3 id="label-reports" data-kk="Репортаждар мен сұхбаттар">Большие репортажи и интервью</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-reports" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-reports" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-reports" role="group" aria-labelledby="label-reports">
+              <a class="work landscape" href="assets/alfiya.mp4" data-id="alfiya" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/alfiya.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:43</span>
+                </span>
+                <strong data-kk="Альфия">Альфия</strong>
+                <small data-kk="«Голоса» жобасына берген сұхбат">Интервью для «Голосов»</small>
+              </a>
+              <a class="work landscape" href="assets/karina.mp4" data-id="karina" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/karina.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:47</span>
+                </span>
+                <strong data-kk="Карина">Карина</strong>
+                <small data-kk="«Голоса» жобасына берген сұхбат">Интервью для «Голосов»</small>
+              </a>
+              <a class="work landscape" href="assets/izi.mp4" data-id="izi" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/izi.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">4:45</span>
+                </span>
+                <strong data-kk="Татьяна, IZI">Татьяна, IZI</strong>
+                <small data-kk="Дүкеннен репортаж">Репортаж из магазина</small>
+              </a>
+              <a class="work landscape" href="assets/strongman.mp4" data-id="strongman" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/strongman.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">3:26</span>
+                </span>
+                <strong data-kk="Михаил Шивляков">Михаил Шивляков</strong>
+                <small data-kk="Спорт залындағы сұхбат">Интервью в зале</small>
+              </a>
+              <a class="work landscape" href="assets/street.mp4" data-id="street" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/street.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">2:22</span>
+                </span>
+                <strong data-kk="Ленин көшесінде">На улице Ленина</strong>
+                <small data-kk="Көшедегі сұхбаттар">Разговоры с прохожими</small>
+              </a>
+              <a class="work" href="assets/night.mp4" data-id="night" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/night.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:16</span>
+                </span>
+                <strong data-kk="Түнгі түсірілім">Ночная съёмка</strong>
+                <small data-kk="Клубтағы сұхбаттар">Интервью в клубе</small>
+              </a>
+              <a class="work" href="assets/makeup.mp4" data-id="makeup" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/makeup.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:08</span>
+                </span>
+                <strong data-kk="Жаңа бейне">Новый образ</strong>
+                <small data-kk="Кейіпкер бейнесінің жасалуы">От грима до съёмки</small>
+              </a>
+              <a class="work" href="assets/voices-live.mp4" data-id="voices-live" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/voices-live.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">4:43</span>
+                </span>
+                <strong data-kk="«Голоса»">«Голоса»</strong>
+                <small data-kk="Қатысушылармен репортаж">Репортаж с участниками</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="restaurants" aria-labelledby="label-restaurants">
+            <div class="chapter-top">
+              <h3 id="label-restaurants" data-kk="Мейрамханалар">Рестораны</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-restaurants" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-restaurants" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-restaurants" role="group" aria-labelledby="label-restaurants">
+              <a class="work" href="assets/pro-hinkali.mp4" data-id="pro-hinkali" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/pro-hinkali.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:38</span>
+                </span>
+                <strong data-kk="PRO. Хинкали">PRO. Хинкали</strong>
+                <small data-kk="Мейрамханаға шолу">Обзор ресторана</small>
+              </a>
+              <a class="work" href="assets/1984.mp4" data-id="1984" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/1984.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">2:00</span>
+                </span>
+                <strong data-kk="1984">1984</strong>
+                <small data-kk="Барға шолу">Обзор бара</small>
+              </a>
+              <a class="work" href="assets/bella.mp4" data-id="bella" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/bella.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">2:42</span>
+                </span>
+                <strong data-kk="«Белла, красное»">«Белла, красное»</strong>
+                <small data-kk="Мейрамханаға шолу">Обзор ресторана</small>
+              </a>
+              <a class="work" href="assets/remi.mp4" data-id="remi" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/remi.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">2:13</span>
+                </span>
+                <strong data-kk="«Реми»">«Реми»</strong>
+                <small data-kk="Мейрамханаға шолу">Обзор ресторана</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="events" aria-labelledby="label-events">
+            <div class="chapter-top">
+              <h3 id="label-events" data-kk="Концерттер, іс-шаралар мен клиптер">Концерты, мероприятия и клипы</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-events" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-events" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-events" role="group" aria-labelledby="label-events">
+              <a class="work" href="assets/concert.mp4" data-id="concert" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/concert.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:08</span>
+                </span>
+                <strong data-kk="«Голоса»">«Голоса»</strong>
+                <small data-kk="Концерт">Концерт</small>
+              </a>
+              <a class="work landscape" href="assets/omichi.mp4" data-id="omichi" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/omichi.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:59</span>
+                </span>
+                <strong data-kk="«Омичи»">«Омичи»</strong>
+                <small data-kk="Сахна сыртында">За кулисами шоу</small>
+              </a>
+              <a class="work landscape" href="assets/school.mp4" data-id="school" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/school.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">2:25</span>
+                </span>
+                <strong data-kk="№ 38 мектептің мерейтойы">Юбилей школы № 38</strong>
+                <small data-kk="Мерекелік репортаж">Праздничный репортаж</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="places" aria-labelledby="label-places">
+            <div class="chapter-top">
+              <h3 id="label-places" data-kk="Жылжымайтын мүлік">Недвижимость</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-places" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-places" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-places" role="group" aria-labelledby="label-places">
+              <a class="work" href="assets/burabay.mp4" data-id="burabay" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/burabay.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:40</span>
+                </span>
+                <strong data-kk="«Көктем»">«Көктем»</strong>
+                <small data-kk="Бурабайдағы қонақүй кешені">Гостиничный комплекс в Бурабае</small>
+              </a>
+              <a class="work" href="assets/apartment.mp4" data-id="apartment" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/apartment.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:55</span>
+                </span>
+                <strong data-kk="Пәтер">Квартира</strong>
+                <small data-kk="Интерьері мен бөлмелердің орналасуы">Интерьер и планировка</small>
+              </a>
+              <a class="work" href="assets/business.mp4" data-id="business" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/business.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:35</span>
+                </span>
+                <strong data-kk="Бизнес орталығы">Бизнес-центр</strong>
+                <small data-kk="Кеңсе бөлмелері">Офисные помещения</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="fields" aria-labelledby="label-fields">
+            <div class="chapter-top">
+              <h3 id="label-fields" data-kk="Көкшетаудағы өндіріс">Производство в Көкшетау</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-fields" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-fields" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-fields" role="group" aria-labelledby="label-fields">
+              <a class="work" href="assets/kokshetau.mp4" data-id="kokshetau" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/kokshetau.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">3:38</span>
+                </span>
+                <strong data-kk="Көкшетаудағы шаруашылық">Хозяйство в Көкшетау</strong>
+                <small data-kk="Картоп, зығыр, сәбіз және мал шаруашылығы">Картофель, лён, морковь и животноводство</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="weddings" aria-labelledby="label-weddings">
+            <div class="chapter-top">
+              <h3 id="label-weddings" data-kk="Үйлену тойлары және неке қию">Свадьбы и регистрации</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-weddings" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-weddings" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-weddings" role="group" aria-labelledby="label-weddings">
+              <a class="work landscape" href="assets/sde.mp4" data-id="sde" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/sde.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">9:25</span>
+                </span>
+                <strong data-kk="Үйлену тойы">Свадебный фильм</strong>
+                <small data-kk="Той күні жасалған монтаж">Монтаж в день свадьбы</small>
+              </a>
+              <a class="work" href="assets/first-dance.mp4" data-id="first-dance" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/first-dance.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">1:28</span>
+                </span>
+                <strong data-kk="Той кеші">Свадебный вечер</strong>
+                <small data-kk="Алғашқы би және той">Первый танец и праздник</small>
+              </a>
+              <a class="work landscape" href="assets/registration.mp4" data-id="registration" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/registration.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">4:18</span>
+                </span>
+                <strong data-kk="Некені тіркеу">Регистрация брака</strong>
+                <small data-kk="Неке қию рәсімі">Свадебная церемония</small>
+              </a>
+              <a class="work" href="assets/ceremony.mp4" data-id="ceremony" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/ceremony.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:34</span>
+                </span>
+                <strong data-kk="Той күні">День свадьбы</strong>
+                <small data-kk="Жас жұбайлардың серуені">Прогулка молодожёнов</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="film" aria-labelledby="label-film">
+            <div class="chapter-top">
+              <h3 id="label-film" data-kk="«Выпускной»">«Выпускной»</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-film" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-film" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-film" role="group" aria-labelledby="label-film">
+              <a class="work landscape" href="assets/graduation.mp4" data-id="graduation" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="1280" height="720" loading="lazy" decoding="async" alt="" src="assets/graduation.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">6:57</span>
+                </span>
+                <strong data-kk="«Выпускной»">«Выпускной»</strong>
+                <small data-kk="Қысқаметражды фильм">Короткометражный фильм</small>
+              </a>
+            </div>
+          </section>
+          <section class="chapter" id="ads" aria-labelledby="label-ads">
+            <div class="chapter-top">
+              <h3 id="label-ads" data-kk="Контент және жарнама">Контент и реклама</h3>
+              <div class="stepper" hidden>
+                <button type="button" class="prev" aria-controls="reel-ads" aria-label="Листать назад" data-label="Артқа"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+                <button type="button" class="next" aria-controls="reel-ads" aria-label="Листать вперёд" data-label="Алға"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              </div>
+            </div>
+            <div class="track" id="reel-ads" role="group" aria-labelledby="label-ads">
+              <a class="work" href="assets/kia.mp4" data-id="kia" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/kia.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:24</span>
+                </span>
+                <strong data-kk="Kia">Kia</strong>
+                <small data-kk="Автосалонда түсірілген ролик">Съёмка в автосалоне</small>
+              </a>
+              <a class="work" href="assets/honey.mp4" data-id="honey" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/honey.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:20</span>
+                </span>
+                <strong data-kk="Honey Bee">Honey Bee</strong>
+                <small data-kk="Өнім түсірілімі">Предметная съёмка</small>
+              </a>
+              <a class="work" href="assets/beauty.mp4" data-id="beauty" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/beauty.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:28</span>
+                </span>
+                <strong data-kk="Шеберлік сабағы">Мастер-класс</strong>
+                <small data-kk="Шаш үлгісі мен макияж">Укладка и макияж</small>
+              </a>
+              <a class="work" href="assets/city.mp4" data-id="city" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/city.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:08</span>
+                </span>
+                <strong data-kk="Қаладағы макияж">Макияж в городе</strong>
+                <small data-kk="Әлеуметтік желіге арналған ролик">Ролик для соцсетей</small>
+              </a>
+              <a class="work" href="assets/street-look.mp4" data-id="street-look" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/street-look.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:09</span>
+                </span>
+                <strong data-kk="Көше сәні">Уличный стиль</strong>
+                <small data-kk="Сән үлгісін түсіру">Съёмка образа</small>
+              </a>
+              <a class="work" href="assets/space.mp4" data-id="space" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/space.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:11</span>
+                </span>
+                <strong data-kk="GUSSI">GUSSI</strong>
+                <small data-kk="«Космос»">«Космос»</small>
+              </a>
+              <a class="work" href="assets/gussi-garden.mp4" data-id="gussi-garden" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/gussi-garden.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:39</span>
+                </span>
+                <strong data-kk="GUSSI">GUSSI</strong>
+                <small data-kk="«Дача»">«Дача»</small>
+              </a>
+              <a class="work" href="assets/wisteria.mp4" data-id="wisteria" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/wisteria.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:09</span>
+                </span>
+                <strong data-kk="Wisteria">Wisteria</strong>
+                <small data-kk="Салондағы бір күн">День в салоне</small>
+              </a>
+              <a class="work" href="assets/ws.mp4" data-id="ws" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/ws.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:19</span>
+                </span>
+                <strong data-kk="WS">WS</strong>
+                <small data-kk="Шеберге жазылу">Запись к мастеру</small>
+              </a>
+              <a class="work" href="assets/dasha.mp4" data-id="dasha" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/dasha.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:14</span>
+                </span>
+                <strong data-kk="Даша">Даша</strong>
+                <small data-kk="Әлеуметтік желіге арналған ролик">Ролик для соцсетей</small>
+              </a>
+              <a class="work" href="assets/look.mp4" data-id="look" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/look.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:10</span>
+                </span>
+                <strong data-kk="Образ ауыстыру">Смена образа</strong>
+                <small data-kk="Кадрдағы өзгеріс">Переход в кадре</small>
+              </a>
+              <a class="work" href="assets/aima.mp4" data-id="aima" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/aima.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:09</span>
+                </span>
+                <strong data-kk="Аима">Аима</strong>
+                <small data-kk="Студиядағы түсірілім">Съёмка в студии</small>
+              </a>
+              <a class="work" href="assets/aima-look.mp4" data-id="aima-look" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/aima-look.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:10</span>
+                </span>
+                <strong data-kk="Аима">Аима</strong>
+                <small data-kk="Макияж ірі планда">Макияж крупным планом</small>
+              </a>
+              <a class="work" href="assets/barber.mp4" data-id="barber" aria-haspopup="dialog">
+                <span class="cover">
+                  <img width="720" height="1280" loading="lazy" decoding="async" alt="" src="assets/barber.webp">
+                  <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+                  <span class="time">0:29</span>
+                </span>
+                <strong data-kk="Барбер">Барбер</strong>
+                <small data-kk="Шебердің жұмысы">Работа мастера</small>
+              </a>
+            </div>
+          </section>
+
         </div>
+
       </section>
       <section id="about" aria-labelledby="about-title">
         <div class="story wrap">
-          <div class="spread">
-            <figure><img alt="Mira" data-alt="Mira" src="assets/mira.webp" width="1152" height="1536" loading="lazy"></figure>
-            <figure><img alt="Mira у Байтерека" data-alt="Mira Бәйтеректің жанында" src="assets/daylight.webp" width="1152" height="864" loading="lazy"></figure>
-          </div>
+          <div class="portrait-end"><img src="assets/mira-light.webp" width="1440" height="1920" alt="Mira" loading="lazy" decoding="async"></div>
           <div class="bio">
             <p class="eyebrow micro" data-kk="Мен туралы">Обо мне</p>
-            <h2 id="about-title" data-kk="Менің атым Mira">Меня зовут Mira</h2>
-            <p data-kk="Астанада тұрамын. Үш жылдан бері тік және көлденең форматта видео түсіріп, монтаждаймын. Қысқа рилстер, көлемді репортаждар мен қысқаметражды фильмдер түсіремін.">Живу в Астане. Три года снимаю и монтирую вертикальные и горизонтальные видео. Делаю короткие Reels, большие репортажи и короткометражные фильмы.</p>
-            <p data-kk="Көкшетаудағы шаруашылық туралы репортажда картоп, зығыр мен сәбіз өсірілетін алқаптарды, егін жинау науқанын және фермадағы малды түсірдім.">Для репортажа о хозяйстве в Көкшетау я снимала поля картофеля, льна и моркови, уборку урожая и животных на ферме.</p>
+            <h2 id="about-title">Mira</h2>
+            <p data-kk="Астанада тұрамын. Үш жылдан бері тік және көлденең форматта видео түсіріп, монтаждаймын. Қысқа Reels, көлемді репортаждар мен қысқаметражды фильмдер түсіремін.">Живу в Астане. Три года снимаю и монтирую вертикальные и горизонтальные видео. Делаю короткие Reels, большие репортажи и короткометражные фильмы.</p>
+            <p data-kk="Сочиде «КиВиН» фестивалін түсірдім. Ал Көкшетаудағы шаруашылық туралы репортажда картоп, зығыр мен сәбіз алқаптарын, егін жинау науқанын және фермадағы малды көрсеттім.">В Сочи снимала фестиваль «КиВиН» за кулисами и на сцене. Для репортажа о хозяйстве в Көкшетау снимала поля картофеля, льна и моркови, уборку урожая и животных на ферме.</p>
+            <div class="bio-links">
+              <a href="#reports" class="text-link"><span data-kk="Репортаждар">К репортажам</span><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://wa.me/77088513036" target="_blank" rel="noopener noreferrer" class="text-link"><span data-kk="WhatsApp-қа жазу">Написать в WhatsApp</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
           </div>
         </div>
       </section>
-      </main>
+    </main>
     <footer id="contact">
-        <div class="wrap">
-          <h2 data-kk="Түсірілімді талқылайық па?">Обсудим съёмку?</h2>
-          <p data-kk="WhatsApp арқылы не түсіргіңіз келетінін және қай күнге жоспарлағаныңызды жазыңыз.">Напишите в WhatsApp, что хотите снять и на какую дату планируете съёмку.</p>
-          <a class="button" href="https://wa.me/77088513036" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#whatsapp"/></svg><span data-kk="WhatsApp-қа жазу">Написать в WhatsApp</span></a>
+      <div class="wrap">
           <div class="sign">
             <span>© Mira</span>
             <a href="tel:+77088513036">+7 708 851 30 36</a>
@@ -243,6 +765,7 @@
         </div>
       </footer>
   </div>
+  <a class="back-to-list" href="#works" hidden aria-label="К разделам портфолио" data-label="Портфолио бөлімдеріне оралу"><svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
   <dialog aria-labelledby="caption">
     <div class="viewer">
       <div class="viewer-top">
